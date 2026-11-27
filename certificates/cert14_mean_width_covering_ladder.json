@@ -1,0 +1,48 @@
+{
+  "cases": [
+    {
+      "beats_hadwiger_8": true,
+      "hadwiger_covering_bound_2_plus_m": 3,
+      "m_shadow_arcs": 1,
+      "mean_width_int_hS_threshold": "1/4",
+      "strict_L_S_threshold_2m": 2
+    },
+    {
+      "beats_hadwiger_8": true,
+      "hadwiger_covering_bound_2_plus_m": 4,
+      "m_shadow_arcs": 2,
+      "mean_width_int_hS_threshold": "1/2",
+      "strict_L_S_threshold_2m": 4
+    },
+    {
+      "beats_hadwiger_8": true,
+      "hadwiger_covering_bound_2_plus_m": 5,
+      "m_shadow_arcs": 3,
+      "mean_width_int_hS_threshold": "3/4",
+      "strict_L_S_threshold_2m": 6
+    },
+    {
+      "beats_hadwiger_8": true,
+      "hadwiger_covering_bound_2_plus_m": 6,
+      "m_shadow_arcs": 4,
+      "mean_width_int_hS_threshold": "1",
+      "strict_L_S_threshold_2m": 8
+    },
+    {
+      "beats_hadwiger_8": true,
+      "hadwiger_covering_bound_2_plus_m": 7,
+      "m_shadow_arcs": 5,
+      "mean_width_int_hS_threshold": "5/4",
+      "strict_L_S_threshold_2m": 10
+    },
+    {
+      "beats_hadwiger_8": false,
+      "hadwiger_covering_bound_2_plus_m": 8,
+      "m_shadow_arcs": 6,
+      "mean_width_int_hS_threshold": "3/2",
+      "strict_L_S_threshold_2m": 12
+    }
+  ],
+  "certificate": "cert14_mean_width_covering_ladder",
+  "verified": true
+}

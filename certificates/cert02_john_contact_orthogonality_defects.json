@@ -1,0 +1,62 @@
+{
+  "cases": [
+    {
+      "body": "Cube [-1,1]^3",
+      "c_s": "1",
+      "contact_defect_exact": "0",
+      "eta_lb_M3_over_9": {
+        "hi": "0",
+        "lo": "0"
+      },
+      "r_pairs": 3
+    },
+    {
+      "body": "Regular Octahedron",
+      "c_s": "3/4",
+      "contact_defect_exact": "1/2",
+      "eta_lb_M3_over_9": {
+        "hi": "138888889/10000000000",
+        "lo": "17361111/1250000000"
+      },
+      "r_pairs": 4
+    },
+    {
+      "body": "Rhombic Dodecahedron",
+      "c_s": "1/2",
+      "contact_defect_exact": "1/2",
+      "eta_lb_M3_over_9": {
+        "hi": "138888889/10000000000",
+        "lo": "17361111/1250000000"
+      },
+      "r_pairs": 6
+    },
+    {
+      "body": "Regular Dodecahedron",
+      "c_s": "1/2",
+      "contact_defect_iv": {
+        "hi": "386271243/625000000",
+        "lo": "6180339887/10000000000"
+      },
+      "eta_lb_M3_over_9": {
+        "hi": "262297753/10000000000",
+        "lo": "32787219/1250000000"
+      },
+      "r_pairs": 6
+    },
+    {
+      "body": "Regular Icosahedron",
+      "c_s": "3/10",
+      "contact_defect_iv": {
+        "hi": "5708203933/10000000000",
+        "lo": "1427050983/2500000000"
+      },
+      "eta_lb_M3_over_9": {
+        "hi": "103329883/5000000000",
+        "lo": "41331953/2000000000"
+      },
+      "r_pairs": 10
+    }
+  ],
+  "certificate": "cert02_john_contact_orthogonality_defects",
+  "verified": true
+}

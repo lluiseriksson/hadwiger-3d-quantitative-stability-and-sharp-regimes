@@ -1,0 +1,25 @@
+{
+  "certificate": "cert05_regular_octahedron_regime_jump",
+  "edge_norm_S": "2",
+  "edges": 12,
+  "eta_actual": {
+    "hi": "4826985583/10000000000",
+    "lo": "2413492791/5000000000"
+  },
+  "eta_stability_lb_1_over_72": "1/72",
+  "euclidean_8_int_hS": {
+    "hi": "57586507209/5000000000",
+    "lo": "115173014417/10000000000"
+  },
+  "euclidean_covering_bound": 8,
+  "ext_dihedral_angle_arccos_1_3": {
+    "hi": "6154797087/5000000000",
+    "lo": "12309594173/10000000000"
+  },
+  "minkowski_avg_L_S": {
+    "hi": "11754796561/1250000000",
+    "lo": "94038372487/10000000000"
+  },
+  "minkowski_covering_bound": 7,
+  "verified": true
+}

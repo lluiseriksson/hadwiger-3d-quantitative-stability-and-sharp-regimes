@@ -1,0 +1,28 @@
+{
+  "certificate": "cert07_rhombic_dodecahedron_and_truncated_octahedron",
+  "rhombic_dodecahedron": {
+    "covering_bound": 7,
+    "edges": 24,
+    "euclidean_4_sqrt6": {
+      "hi": "6123724357/625000000",
+      "lo": "97979589711/10000000000"
+    },
+    "generator_norm_S": "1/2",
+    "generic_samples_checked": 5,
+    "pointwise_constant_L_S": "8",
+    "zones_k": 4
+  },
+  "truncated_octahedron": {
+    "covering_bound": 7,
+    "dihedral_sum_equals_pi": true,
+    "edges": 36,
+    "euclidean_4_sqrt6": {
+      "hi": "6123724357/625000000",
+      "lo": "97979589711/10000000000"
+    },
+    "generator_norm_S": "1/3",
+    "pointwise_constant_L_S": "8",
+    "zones_k": 6
+  },
+  "verified": true
+}

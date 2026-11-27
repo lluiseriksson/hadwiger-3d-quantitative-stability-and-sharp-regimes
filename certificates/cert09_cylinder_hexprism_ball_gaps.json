@@ -1,0 +1,38 @@
+{
+  "certificate": "cert09_cylinder_hexprism_ball_gaps",
+  "cylinder": {
+    "euclidean_2pi_plus_4": {
+      "hi": "6426990817/625000000",
+      "lo": "102831853071/10000000000"
+    },
+    "euclidean_covering_bound": 8
+  },
+  "hexagonal_prism": {
+    "euclidean_4sqrt3_plus_4": {
+      "hi": "109282032303/10000000000",
+      "lo": "54641016151/5000000000"
+    },
+    "euclidean_covering_bound": 8,
+    "generator_norms_S": [
+      "1/2",
+      "1/2",
+      "1/2",
+      "1"
+    ],
+    "minkowski_covering_bound": 8,
+    "pointwise_constant_L_S": "10",
+    "zones_k": 4
+  },
+  "unit_ball_B3": {
+    "euclidean_8_int_hB3_exact": "8",
+    "outer_polytope_zigzag_ratio_4_over_pi": {
+      "hi": "1591549431/1250000000",
+      "lo": "12732395447/10000000000"
+    },
+    "smooth_equator_2pi": {
+      "hi": "3926990817/625000000",
+      "lo": "62831853071/10000000000"
+    }
+  },
+  "verified": true
+}

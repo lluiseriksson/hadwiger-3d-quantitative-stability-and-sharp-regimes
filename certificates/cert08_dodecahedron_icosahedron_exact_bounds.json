@@ -1,0 +1,36 @@
+{
+  "certificate": "cert08_dodecahedron_icosahedron_exact_bounds",
+  "dodecahedron": {
+    "covering_bound": 7,
+    "edge_norm_S": {
+      "hi": "3819660113/5000000000",
+      "lo": "305572809/400000000"
+    },
+    "edge_norm_S_formula": "3 - sqrt(5)",
+    "euclidean_8_int_hS": {
+      "hi": "11868361131/1250000000",
+      "lo": "94946889047/10000000000"
+    },
+    "minkowski_avg_L_S": {
+      "hi": "1009583099/125000000",
+      "lo": "80766647919/10000000000"
+    }
+  },
+  "icosahedron": {
+    "covering_bound": 7,
+    "edge_norm_S": {
+      "hi": "494427191/400000000",
+      "lo": "6180339887/5000000000"
+    },
+    "edge_norm_S_formula": "sqrt(5) - 1",
+    "euclidean_8_int_hS": {
+      "hi": "11525440781/1250000000",
+      "lo": "92203526247/10000000000"
+    },
+    "minkowski_avg_L_S": {
+      "hi": "4306699281/500000000",
+      "lo": "86133985619/10000000000"
+    }
+  },
+  "verified": true
+}

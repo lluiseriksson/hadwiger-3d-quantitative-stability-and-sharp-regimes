@@ -1,0 +1,55 @@
+{
+  "cases": [
+    {
+      "L_S_exact": "4/3",
+      "all_points_covered": true,
+      "d": 2,
+      "lambda_0": "2/3",
+      "num_helly_points": 3
+    },
+    {
+      "L_S_exact": "3/2",
+      "all_points_covered": true,
+      "d": 3,
+      "lambda_0": "3/4",
+      "num_helly_points": 4
+    },
+    {
+      "L_S_exact": "8/5",
+      "all_points_covered": true,
+      "d": 4,
+      "lambda_0": "4/5",
+      "num_helly_points": 5
+    },
+    {
+      "L_S_exact": "5/3",
+      "all_points_covered": true,
+      "d": 5,
+      "lambda_0": "5/6",
+      "num_helly_points": 6
+    },
+    {
+      "L_S_exact": "12/7",
+      "all_points_covered": true,
+      "d": 6,
+      "lambda_0": "6/7",
+      "num_helly_points": 7
+    },
+    {
+      "L_S_exact": "7/4",
+      "all_points_covered": true,
+      "d": 7,
+      "lambda_0": "7/8",
+      "num_helly_points": 8
+    },
+    {
+      "L_S_exact": "16/9",
+      "all_points_covered": true,
+      "d": 8,
+      "lambda_0": "8/9",
+      "num_helly_points": 9
+    }
+  ],
+  "certificate": "cert04_d_dimensional_lemma34_telescoping_check",
+  "verified": true
+}

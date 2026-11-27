@@ -1,0 +1,17 @@
+{
+  "L_squared_exact": 12,
+  "M_max_sqrt3_minus_1": {
+    "hi": "1830127019/2500000000",
+    "lo": "292820323/400000000"
+  },
+  "certificate": "cert01_quantitative_stability_antipodal_caps",
+  "delta_max_cap_radius": {
+    "hi": "422649731/2000000000",
+    "lo": "1056624327/5000000000"
+  },
+  "eta_stability_constant": "1/9",
+  "lambda_explicit_constant": "1/216",
+  "lambda_inf_constant": "1/108",
+  "two_delta_strictly_below_2": true,
+  "verified": true
+}

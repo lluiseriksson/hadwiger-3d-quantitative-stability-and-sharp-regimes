@@ -1,0 +1,66 @@
+{
+  "cases": [
+    {
+      "body": "Regular Octahedron",
+      "eta_iv": {
+        "hi": "4826985583/10000000000",
+        "lo": "2413492791/5000000000"
+      },
+      "lam_explicit_upper_bound": "9798875601/10000000000",
+      "lam_inf_upper_bound": "4798875601/5000000000",
+      "strictly_below_1": true
+    },
+    {
+      "body": "Regular Tetrahedron / Cuboctahedron",
+      "eta_iv": {
+        "hi": "16789543393/10000000000",
+        "lo": "524673231/312500000"
+      },
+      "lam_explicit_upper_bound": "2325108923/2500000000",
+      "lam_inf_upper_bound": "1075108923/1250000000",
+      "strictly_below_1": true
+    },
+    {
+      "body": "Rhombic Dodecahedron / Truncated Octahedron",
+      "eta_iv": {
+        "hi": "22020410289/10000000000",
+        "lo": "1376275643/625000000"
+      },
+      "lam_explicit_upper_bound": "1816496581/2000000000",
+      "lam_inf_upper_bound": "816496581/1000000000",
+      "strictly_below_1": true
+    },
+    {
+      "body": "Regular Dodecahedron",
+      "eta_iv": {
+        "hi": "25053110953/10000000000",
+        "lo": "3131638869/1250000000"
+      },
+      "lam_explicit_upper_bound": "8956120377/10000000000",
+      "lam_inf_upper_bound": "3956120377/5000000000",
+      "strictly_below_1": true
+    },
+    {
+      "body": "Regular Icosahedron",
+      "eta_iv": {
+        "hi": "27796473753/10000000000",
+        "lo": "3474559219/1250000000"
+      },
+      "lam_explicit_upper_bound": "4420906797/5000000000",
+      "lam_inf_upper_bound": "1920906797/2500000000",
+      "strictly_below_1": true
+    },
+    {
+      "body": "Unit Ball B^3",
+      "eta_iv": {
+        "hi": "4",
+        "lo": "4"
+      },
+      "lam_explicit_upper_bound": "4166666667/5000000000",
+      "lam_inf_upper_bound": "6666666667/10000000000",
+      "strictly_below_1": true
+    }
+  ],
+  "certificate": "cert13_explicit_shadow_homothety_ratios",
+  "verified": true
+}

@@ -1,0 +1,88 @@
+{
+  "author": "Lluis Eriksson",
+  "certificate_count": 16,
+  "certificates": [
+    {
+      "bytes": 459,
+      "file": "cert01_quantitative_stability_antipodal_caps.json",
+      "sha256": "05d49b8a5b6ef8faf20b5f31422a304d7ec96f39e1ac20fb676eea5c991a32b5"
+    },
+    {
+      "bytes": 1402,
+      "file": "cert02_john_contact_orthogonality_defects.json",
+      "sha256": "1dbbf7ee6c587019d1028c245e3ff0add4746cab9e2da66fbf8371c79b660605"
+    },
+    {
+      "bytes": 4137,
+      "file": "cert03_d_dimensional_john_mean_width_constants.json",
+      "sha256": "bb94faefa56fa8bd033c9d85cb38b8fa5756c6fcddae3550aa0957944d03e3cb"
+    },
+    {
+      "bytes": 1089,
+      "file": "cert04_d_dimensional_lemma34_telescoping_check.json",
+      "sha256": "928099f4e4457a9ebf038441d7310701eaf18748d3918cf354e3608ea5388c8f"
+    },
+    {
+      "bytes": 636,
+      "file": "cert05_regular_octahedron_regime_jump.json",
+      "sha256": "6181f2022acf673e050d35191590e091e01f733cf01421464edfac2e65b9892a"
+    },
+    {
+      "bytes": 427,
+      "file": "cert06_tetrahedron_cuboctahedron_regime_jump.json",
+      "sha256": "1851b6778d8b6c992cffaa7ac63d338d33c9b278b6e2bdea16ec3ad9d1195d69"
+    },
+    {
+      "bytes": 698,
+      "file": "cert07_rhombic_dodecahedron_and_truncated_octahedron.json",
+      "sha256": "b248b04e8ba6d06f2918f8418205048d1a469954fd9e4960bc0b96c4669490d5"
+    },
+    {
+      "bytes": 905,
+      "file": "cert08_dodecahedron_icosahedron_exact_bounds.json",
+      "sha256": "d7602d059f1c238561946333533b25e52800c4bae91c1d1cc4c0d97cf5abbf85"
+    },
+    {
+      "bytes": 896,
+      "file": "cert09_cylinder_hexprism_ball_gaps.json",
+      "sha256": "4567c5654b5f17139d875739b1105eeb68c488288921db9d1a89c6143970f1c0"
+    },
+    {
+      "bytes": 1181,
+      "file": "cert10_cube_zero_variance_shadow_length.json",
+      "sha256": "f04bf7b09968072619a4ca48e8cbd1704e04436a8021f9f8649a437ecdc9930f"
+    },
+    {
+      "bytes": 3565,
+      "file": "cert11_epsilon_rounded_cube_transition.json",
+      "sha256": "aa09608275a381383bdf06d21f2d4f10d85fcd89d3b470032d58df18e7b31d27"
+    },
+    {
+      "bytes": 1598,
+      "file": "cert12_lemma34_sharpness_all_dims.json",
+      "sha256": "cd64b3e6b2d0349fb3651a488534d3cab7ff9826c912af2ebe6e1fb5e8002b7c"
+    },
+    {
+      "bytes": 1890,
+      "file": "cert13_explicit_shadow_homothety_ratios.json",
+      "sha256": "11f63546b6ef9214c3b8f974df0951eb0e9998c4174bc8d01f7abc97ddbccb79"
+    },
+    {
+      "bytes": 1265,
+      "file": "cert14_mean_width_covering_ladder.json",
+      "sha256": "7cdbcc8f03524950b481b3900ac94ff99906ffd1cc8b2a49ae69cde7600051e3"
+    },
+    {
+      "bytes": 224,
+      "file": "cert15_exact_john_decompositions_verified.json",
+      "sha256": "12ccddcbd1c7039e25bd1b7ac68857ddc8a45562045c370790bb074a1d4e6063"
+    },
+    {
+      "bytes": 3700,
+      "file": "cert16_master_canonical_bodies_comparison.json",
+      "sha256": "16ebbbb2dc8be8fff7d3c73d5298ede3855bf4fc98b98f9a668d2a1a2d35f659"
+    }
+  ],
+  "paper": "Paper 118: Quantitative Cube-Rigidity Stability, Sharp Mean-Width Covering Regimes, and Exact Minkowski Shadow-Boundary Gaps for Hadwiger's Conjecture in Three Dimensions",
+  "zero_float_policy": true
+}

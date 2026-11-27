@@ -1,0 +1,69 @@
+{
+  "cases": [
+    {
+      "can_cover_chord": false,
+      "chord_S_length": "2",
+      "d": 2,
+      "homothet_S_diameter": "999/500",
+      "test_homothety_lam": "999/1000"
+    },
+    {
+      "can_cover_chord": false,
+      "chord_S_length": "2",
+      "d": 3,
+      "homothet_S_diameter": "999/500",
+      "test_homothety_lam": "999/1000"
+    },
+    {
+      "can_cover_chord": false,
+      "chord_S_length": "2",
+      "d": 4,
+      "homothet_S_diameter": "999/500",
+      "test_homothety_lam": "999/1000"
+    },
+    {
+      "can_cover_chord": false,
+      "chord_S_length": "2",
+      "d": 5,
+      "homothet_S_diameter": "999/500",
+      "test_homothety_lam": "999/1000"
+    },
+    {
+      "can_cover_chord": false,
+      "chord_S_length": "2",
+      "d": 6,
+      "homothet_S_diameter": "999/500",
+      "test_homothety_lam": "999/1000"
+    },
+    {
+      "can_cover_chord": false,
+      "chord_S_length": "2",
+      "d": 7,
+      "homothet_S_diameter": "999/500",
+      "test_homothety_lam": "999/1000"
+    },
+    {
+      "can_cover_chord": false,
+      "chord_S_length": "2",
+      "d": 8,
+      "homothet_S_diameter": "999/500",
+      "test_homothety_lam": "999/1000"
+    },
+    {
+      "can_cover_chord": false,
+      "chord_S_length": "2",
+      "d": 9,
+      "homothet_S_diameter": "999/500",
+      "test_homothety_lam": "999/1000"
+    },
+    {
+      "can_cover_chord": false,
+      "chord_S_length": "2",
+      "d": 10,
+      "homothet_S_diameter": "999/500",
+      "test_homothety_lam": "999/1000"
+    }
+  ],
+  "certificate": "cert12_lemma34_sharpness_all_dims",
+  "verified": true
+}
